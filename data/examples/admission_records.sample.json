@@ -1,15 +1,15 @@
 [
   {
-    "university": "示例理工大学",
-    "group": "物理类 03 专业组",
-    "major": "软件工程",
+    "university": "示例大学A",
+    "group": "示例专业组01",
+    "major": "示例专业A",
     "admission_type": "普通类",
     "campus": "主校区",
     "tuition": 12000,
-    "city": "郑州",
+    "city": "示例市A",
     "university_type": "公办本科",
     "requirements": {
-      "subjects": ["物理", "化学"],
+      "subjects": ["科目A", "科目B"],
       "physical_exam": [],
       "foreign_language": null
     },
@@ -21,8 +21,8 @@
       "special_plan": false
     },
     "group_majors": [
-      {"name": "软件工程", "status": "preferred", "tuition": 12000, "physical_exam": []},
-      {"name": "网络工程", "status": "acceptable", "tuition": 12000, "physical_exam": []}
+      {"name": "示例专业A", "status": "preferred", "tuition": 12000, "physical_exam": []},
+      {"name": "示例专业B", "status": "acceptable", "tuition": 12000, "physical_exam": []}
     ],
     "history": [
       {
@@ -32,7 +32,7 @@
         "enrollment_plan": 60,
         "data_level": "major",
         "source": {
-          "title": "示例理工大学2023年录取统计",
+          "title": "示例大学A 2023年录取统计",
           "url": "https://example.edu.cn/admission/2023",
           "publisher": "院校本科招生网"
         },
@@ -45,7 +45,7 @@
         "enrollment_plan": 65,
         "data_level": "major",
         "source": {
-          "title": "示例理工大学2024年录取统计",
+          "title": "示例大学A 2024年录取统计",
           "url": "https://example.edu.cn/admission/2024",
           "publisher": "院校本科招生网"
         },
@@ -58,7 +58,7 @@
         "enrollment_plan": 70,
         "data_level": "major",
         "source": {
-          "title": "示例理工大学2025年录取统计",
+          "title": "示例大学A 2025年录取统计",
           "url": "https://example.edu.cn/admission/2025",
           "publisher": "院校本科招生网"
         },
@@ -67,16 +67,16 @@
     ]
   },
   {
-    "university": "示例工程学院",
-    "group": "物理类 05 专业组",
-    "major": "网络工程",
+    "university": "示例大学B",
+    "group": "示例专业组02",
+    "major": "示例专业B",
     "admission_type": "普通类",
-    "campus": "洛阳校区",
-    "tuition": 15000,
-    "city": "洛阳",
+    "campus": "示例校区B",
+    "tuition": 16666,
+    "city": "示例市B",
     "university_type": "公办本科",
     "requirements": {
-      "subjects": ["物理", "化学"],
+      "subjects": ["科目A", "科目B"],
       "physical_exam": []
     },
     "risk_flags": {
@@ -87,8 +87,8 @@
       "special_plan": false
     },
     "group_majors": [
-      {"name": "网络工程", "status": "preferred", "tuition": 15000, "physical_exam": []},
-      {"name": "电子信息工程", "status": "acceptable", "tuition": 15000, "physical_exam": []}
+      {"name": "示例专业B", "status": "preferred", "tuition": 16666, "physical_exam": []},
+      {"name": "示例专业C", "status": "acceptable", "tuition": 16666, "physical_exam": []}
     ],
     "history": [
       {
@@ -97,7 +97,7 @@
         "rank": 103000,
         "enrollment_plan": 80,
         "data_level": "major",
-        "source": {"title": "示例工程学院2023年录取统计", "url": "https://example.org/2023", "publisher": "院校本科招生网"},
+        "source": {"title": "示例大学B 2023年录取统计", "url": "https://example.org/2023", "publisher": "院校本科招生网"},
         "confidence": "A"
       },
       {
@@ -106,7 +106,7 @@
         "rank": 99000,
         "enrollment_plan": 80,
         "data_level": "major",
-        "source": {"title": "示例工程学院2024年录取统计", "url": "https://example.org/2024", "publisher": "院校本科招生网"},
+        "source": {"title": "示例大学B 2024年录取统计", "url": "https://example.org/2024", "publisher": "院校本科招生网"},
         "confidence": "A"
       },
       {
@@ -115,22 +115,22 @@
         "rank": 96000,
         "enrollment_plan": 90,
         "data_level": "major",
-        "source": {"title": "示例工程学院2025年录取统计", "url": "https://example.org/2025", "publisher": "院校本科招生网"},
+        "source": {"title": "示例大学B 2025年录取统计", "url": "https://example.org/2025", "publisher": "院校本科招生网"},
         "confidence": "A"
       }
     ]
   },
   {
-    "university": "示例应用技术学院",
-    "group": "物理类 08 专业组",
-    "major": "计算机科学与技术",
+    "university": "示例大学C",
+    "group": "示例专业组03",
+    "major": "示例专业C",
     "admission_type": "中外合作",
     "campus": "异地校区",
     "tuition": 32000,
-    "city": "武汉",
+    "city": "示例市C",
     "university_type": "公办本科",
     "requirements": {
-      "subjects": ["物理", "化学"],
+      "subjects": ["科目A", "科目B"],
       "physical_exam": []
     },
     "risk_flags": {
@@ -141,8 +141,8 @@
       "special_plan": false
     },
     "group_majors": [
-      {"name": "计算机科学与技术", "status": "preferred", "tuition": 32000, "physical_exam": []},
-      {"name": "生物工程", "status": "rejected", "tuition": 32000, "physical_exam": ["色弱不宜就读"]}
+      {"name": "示例专业C", "status": "preferred", "tuition": 32000, "physical_exam": []},
+      {"name": "示例受限专业", "status": "rejected", "tuition": 32000, "physical_exam": ["体检限制示例"]}
     ],
     "history": [
       {
@@ -157,4 +157,3 @@
     ]
   }
 ]
-

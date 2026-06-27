@@ -18,13 +18,13 @@ class GaokaoCoreTest(unittest.TestCase):
             "exam": {"rank": 80000},
             "preferences": {"rejected_majors": ["生物工程"]},
             "constraints": {
-                "tuition_budget_per_year": 15000,
+                "tuition_budget_per_year": 18000,
                 "accept_high_tuition_programs": False,
                 "accept_sino_foreign_programs": False,
                 "accept_joint_training": False,
                 "accept_remote_campus": False,
-                "physical_exam_restrictions": ["色弱不宜就读"],
-                "color_vision_status": "轻度色弱",
+                "physical_exam_restrictions": ["体检限制示例"],
+                "color_vision_status": "体检状态示例",
             },
         }
 
@@ -32,11 +32,11 @@ class GaokaoCoreTest(unittest.TestCase):
         return {
             "university": "测试大学",
             "group": "物理类 01 专业组",
-            "major": "软件工程",
+            "major": "示例专业A",
             "admission_type": "普通类",
             "tuition": 12000,
             "risk_flags": {},
-            "group_majors": [{"name": "软件工程", "status": "preferred", "tuition": 12000, "physical_exam": []}],
+            "group_majors": [{"name": "示例专业A", "status": "preferred", "tuition": 12000, "physical_exam": []}],
             "history": [
                 {"year": 2023 + index, "rank": rank, "data_level": data_level, "confidence": confidence}
                 for index, rank in enumerate(ranks)
@@ -62,7 +62,7 @@ class GaokaoCoreTest(unittest.TestCase):
         record = self.record([100000, 98000, 96000])
         record["tuition"] = 32000
         record["risk_flags"] = {"sino_foreign": True, "high_tuition": True, "remote_campus": True}
-        record["group_majors"] = [{"name": "生物工程", "status": "rejected", "tuition": 32000, "physical_exam": ["色弱不宜就读"]}]
+        record["group_majors"] = [{"name": "示例受限专业", "status": "rejected", "tuition": 32000, "physical_exam": ["体检限制示例"]}]
         recommendations = build_recommendations(self.profile(), [record])
         self.assertEqual("不可报", recommendations[0]["risk_level"])
         self.assertTrue(any("用户不接受中外合作" in item for item in recommendations[0]["warnings"]))
