@@ -1,0 +1,46 @@
+exam:
+  year: null
+  province: null
+  score: null
+  rank: null
+  batch: null
+  subject_type: null
+  selected_subjects: []
+  special_category: null
+
+preferences:
+  preferred_majors: []
+  acceptable_majors: []
+  rejected_majors: []
+  preferred_major_categories: []
+  preferred_regions: []
+  rejected_regions: []
+  preferred_cities: []
+  preferred_university_types: []
+  preferred_university_levels: []
+  school_priority: null
+  major_priority: null
+  city_priority: null
+
+constraints:
+  tuition_budget_per_year: null
+  accept_high_tuition_programs: null
+  accept_sino_foreign_programs: null
+  accept_private_universities: null
+  accept_independent_colleges: null
+  accept_joint_training: null
+  accept_remote_campus: null
+  accept_professional_adjustment: null
+  physical_exam_restrictions: []
+  color_vision_status: null
+  other_restrictions: []
+
+strategy:
+  risk_ratio:
+    reach: 0.15
+    target: 0.55
+    safety: 0.30
+  volatility_tolerance: medium
+  preferred_history_years: 3
+  maximum_history_years: 5
+

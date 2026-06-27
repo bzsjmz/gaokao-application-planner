@@ -1,0 +1,15 @@
+weights:
+  admission_match: 0.35
+  major_match: 0.25
+  university_match: 0.12
+  region_match: 0.08
+  tuition_match: 0.06
+  campus_match: 0.04
+  adjustment_safety: 0.06
+  data_confidence: 0.04
+
+score_thresholds:
+  high: 80
+  medium: 60
+  low: 40
+

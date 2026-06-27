@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AdmissionRecords",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["university", "group", "major", "admission_type", "history"],
+    "properties": {
+      "university": {"type": "string"},
+      "group": {"type": ["string", "null"]},
+      "major": {"type": ["string", "null"]},
+      "admission_type": {"type": "string"},
+      "campus": {"type": ["string", "null"]},
+      "tuition": {"type": ["number", "null"]},
+      "city": {"type": ["string", "null"]},
+      "university_type": {"type": ["string", "null"]},
+      "requirements": {"type": "object"},
+      "risk_flags": {"type": "object"},
+      "group_majors": {"type": "array"},
+      "history": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["year", "rank", "data_level", "confidence"],
+          "properties": {
+            "year": {"type": "integer"},
+            "score": {"type": ["number", "null"]},
+            "rank": {"type": ["integer", "null"]},
+            "enrollment_plan": {"type": ["integer", "null"]},
+            "data_level": {"type": "string", "enum": ["university", "group", "major"]},
+            "source": {"type": "object"},
+            "confidence": {"type": "string", "enum": ["A", "B", "C", "D"]}
+          }
+        }
+      }
+    }
+  }
+}
+

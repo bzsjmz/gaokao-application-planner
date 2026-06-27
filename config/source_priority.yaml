@@ -1,0 +1,33 @@
+priority_levels:
+  official:
+    confidence: A
+    sources:
+      - 省教育考试院
+      - 省招生考试院
+      - 院校本科招生网
+      - 院校官方招生章程
+      - 院校官方录取统计
+      - 院校官方招生计划
+      - 教育部阳光高考平台
+  trusted:
+    confidence: B
+    sources:
+      - 掌上高考
+      - 中国教育在线
+      - 省级志愿填报系统
+      - 省级公开数据平台
+  auxiliary:
+    confidence: C
+    sources:
+      - 志愿填报平台
+      - 媒体文章
+      - 自媒体整理
+      - 论坛帖子
+      - 考生分享
+
+rules:
+  prefer_rank_over_score: true
+  minimum_complete_history_years: 3
+  maximum_history_years: 5
+  third_party_sources_are_auxiliary_only: true
+

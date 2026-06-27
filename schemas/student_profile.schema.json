@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudentProfile",
+  "type": "object",
+  "required": ["exam", "preferences", "constraints", "strategy"],
+  "properties": {
+    "exam": {
+      "type": "object",
+      "properties": {
+        "year": {"type": ["integer", "null"]},
+        "province": {"type": ["string", "null"]},
+        "score": {"type": ["number", "null"]},
+        "rank": {"type": ["integer", "null"]},
+        "batch": {"type": ["string", "null"]},
+        "subject_type": {"type": ["string", "null"]},
+        "selected_subjects": {"type": "array", "items": {"type": "string"}},
+        "special_category": {"type": ["string", "null"]}
+      }
+    },
+    "preferences": {"type": "object"},
+    "constraints": {"type": "object"},
+    "strategy": {"type": "object"}
+  }
+}
+

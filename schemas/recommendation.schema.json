@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recommendation",
+  "type": "object",
+  "required": ["university", "risk_level", "conclusion", "data_confidence"],
+  "properties": {
+    "order": {"type": "integer"},
+    "risk_level": {"type": "string", "enum": ["冲", "稳", "保", "强保", "不可报", "信息不足"]},
+    "university": {"type": "string"},
+    "group": {"type": ["string", "null"]},
+    "major": {"type": ["string", "null"]},
+    "history_ranks": {"type": "array", "items": {"type": "object"}},
+    "user_rank": {"type": ["integer", "null"]},
+    "adjustment_risk": {"type": "string"},
+    "data_confidence": {"type": "string", "enum": ["A", "B", "C", "D"]},
+    "conclusion": {"type": "string"},
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  }
+}
+

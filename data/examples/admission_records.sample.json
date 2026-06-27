@@ -1,0 +1,160 @@
+[
+  {
+    "university": "示例理工大学",
+    "group": "物理类 03 专业组",
+    "major": "软件工程",
+    "admission_type": "普通类",
+    "campus": "主校区",
+    "tuition": 12000,
+    "city": "郑州",
+    "university_type": "公办本科",
+    "requirements": {
+      "subjects": ["物理", "化学"],
+      "physical_exam": [],
+      "foreign_language": null
+    },
+    "risk_flags": {
+      "sino_foreign": false,
+      "high_tuition": false,
+      "joint_training": false,
+      "remote_campus": false,
+      "special_plan": false
+    },
+    "group_majors": [
+      {"name": "软件工程", "status": "preferred", "tuition": 12000, "physical_exam": []},
+      {"name": "网络工程", "status": "acceptable", "tuition": 12000, "physical_exam": []}
+    ],
+    "history": [
+      {
+        "year": 2023,
+        "score": 535,
+        "rank": 90000,
+        "enrollment_plan": 60,
+        "data_level": "major",
+        "source": {
+          "title": "示例理工大学2023年录取统计",
+          "url": "https://example.edu.cn/admission/2023",
+          "publisher": "院校本科招生网"
+        },
+        "confidence": "A"
+      },
+      {
+        "year": 2024,
+        "score": 540,
+        "rank": 87000,
+        "enrollment_plan": 65,
+        "data_level": "major",
+        "source": {
+          "title": "示例理工大学2024年录取统计",
+          "url": "https://example.edu.cn/admission/2024",
+          "publisher": "院校本科招生网"
+        },
+        "confidence": "A"
+      },
+      {
+        "year": 2025,
+        "score": 545,
+        "rank": 83000,
+        "enrollment_plan": 70,
+        "data_level": "major",
+        "source": {
+          "title": "示例理工大学2025年录取统计",
+          "url": "https://example.edu.cn/admission/2025",
+          "publisher": "院校本科招生网"
+        },
+        "confidence": "A"
+      }
+    ]
+  },
+  {
+    "university": "示例工程学院",
+    "group": "物理类 05 专业组",
+    "major": "网络工程",
+    "admission_type": "普通类",
+    "campus": "洛阳校区",
+    "tuition": 15000,
+    "city": "洛阳",
+    "university_type": "公办本科",
+    "requirements": {
+      "subjects": ["物理", "化学"],
+      "physical_exam": []
+    },
+    "risk_flags": {
+      "sino_foreign": false,
+      "high_tuition": false,
+      "joint_training": false,
+      "remote_campus": false,
+      "special_plan": false
+    },
+    "group_majors": [
+      {"name": "网络工程", "status": "preferred", "tuition": 15000, "physical_exam": []},
+      {"name": "电子信息工程", "status": "acceptable", "tuition": 15000, "physical_exam": []}
+    ],
+    "history": [
+      {
+        "year": 2023,
+        "score": 520,
+        "rank": 103000,
+        "enrollment_plan": 80,
+        "data_level": "major",
+        "source": {"title": "示例工程学院2023年录取统计", "url": "https://example.org/2023", "publisher": "院校本科招生网"},
+        "confidence": "A"
+      },
+      {
+        "year": 2024,
+        "score": 525,
+        "rank": 99000,
+        "enrollment_plan": 80,
+        "data_level": "major",
+        "source": {"title": "示例工程学院2024年录取统计", "url": "https://example.org/2024", "publisher": "院校本科招生网"},
+        "confidence": "A"
+      },
+      {
+        "year": 2025,
+        "score": 528,
+        "rank": 96000,
+        "enrollment_plan": 90,
+        "data_level": "major",
+        "source": {"title": "示例工程学院2025年录取统计", "url": "https://example.org/2025", "publisher": "院校本科招生网"},
+        "confidence": "A"
+      }
+    ]
+  },
+  {
+    "university": "示例应用技术学院",
+    "group": "物理类 08 专业组",
+    "major": "计算机科学与技术",
+    "admission_type": "中外合作",
+    "campus": "异地校区",
+    "tuition": 32000,
+    "city": "武汉",
+    "university_type": "公办本科",
+    "requirements": {
+      "subjects": ["物理", "化学"],
+      "physical_exam": []
+    },
+    "risk_flags": {
+      "sino_foreign": true,
+      "high_tuition": true,
+      "joint_training": false,
+      "remote_campus": true,
+      "special_plan": false
+    },
+    "group_majors": [
+      {"name": "计算机科学与技术", "status": "preferred", "tuition": 32000, "physical_exam": []},
+      {"name": "生物工程", "status": "rejected", "tuition": 32000, "physical_exam": ["色弱不宜就读"]}
+    ],
+    "history": [
+      {
+        "year": 2025,
+        "score": 510,
+        "rank": 118000,
+        "enrollment_plan": 30,
+        "data_level": "group",
+        "source": {"title": "第三方平台示例数据", "url": "https://example.net/2025", "publisher": "志愿填报平台"},
+        "confidence": "C"
+      }
+    ]
+  }
+]
+
